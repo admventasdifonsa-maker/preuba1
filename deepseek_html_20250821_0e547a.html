@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Primera Página Web</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f8ff;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .container {
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            max-width: 600px;
+            margin: 20px;
+        }
+        
+        .explicacion {
+            background-color: #e8f4f8;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 30px;
+            text-align: left;
+        }
+        
+        h2 {
+            color: #3498db;
+        }
+        
+        .paso {
+            margin-bottom: 15px;
+        }
+        
+        .numero {
+            background-color: #3498db;
+            color: white;
+            width: 25px;
+            height: 25px;
+            border-radius: 50%;
+            display: inline-block;
+            text-align: center;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>¡Hola Mundo!</h1>
+        <p>Esta es mi primera página web publicada en Internet.</p>
+        
+        <div class="explicacion">
+            <h2>¿Cómo publicar una página web?</h2>
+            
+            <div class="paso">
+                <span class="numero">1</span>
+                <strong>Guardar el archivo</strong>: Guarda este código como "index.html" en tu computadora.
+            </div>
+            
+            <div class="paso">
+                <span class="numero">2</span>
+                <strong>Elegir un método de publicación</strong>:
+            </div>
+            
+            <h3>Opción A: GitHub Pages (Gratis)</h3>
+            <ul>
+                <li>Crea una cuenta en <a href="https://github.com" target="_blank">GitHub</a></li>
+                <li>Crea un nuevo repositorio</li>
+                <li>Sube tu archivo index.html</li>
+                <li>Ve a la configuración del repositorio, selecciona la sección "Pages" y elige la rama principal</li>
+                <li>Tu sitio estará disponible en: https://tuusuario.github.io/nombre-repositorio</li>
+            </ul>
+            
+            <h3>Opción B: Netlify (Gratis)</h3>
+            <ul>
+                <li>Regístrate en <a href="https://www.netlify.com" target="_blank">Netlify</a></li>
+                <li>Arrastra y suelta la carpeta con tu archivo HTML en el área indicada</li>
+                <li>Netlify desplegará tu sitio inmediatamente y te dará una URL</li>
+            </ul>
+            
+            <h3>Opción C: Servidor de hosting tradicional</h3>
+            <ul>
+                <li>Contrata un servicio de hosting (como Hostinger, Bluehost, etc.)</li>
+                <li>Usa el administrador de archivos o FTP para subir tu index.html</li>
+                <li>Accede a tu sitio mediante el dominio proporcionado por el hosting</li>
+            </ul>
+            
+            <div class="paso">
+                <span class="numero">3</span>
+                <strong>Comparte tu sitio</strong>: ¡Envía la URL a tus amigos y familiares!
+            </div>
+        </div>
+    </div>
+</body>
+</html>
